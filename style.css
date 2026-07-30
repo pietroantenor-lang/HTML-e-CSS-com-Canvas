@@ -1,0 +1,111 @@
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Cores e tipografia acessíveis (Alto contraste e texto grande) */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 22px; /* Texto grande para facilitar a leitura */
+  line-height: 1.6;
+  background-color: #f4f6f9;
+  color: #111111;
+  padding: 20px;
+}
+
+/* Cabeçalho */
+header {
+  background-color: #004085;
+  color: #ffffff;
+  padding: 25px;
+  text-align: center;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+/* Guia de Acessibilidade */
+.dica-foco {
+  background-color: #fff3cd;
+  border-left: 8px solid #ffeba2;
+  padding: 15px;
+  margin-bottom: 25px;
+  border-radius: 6px;
+  font-weight: bold;
+  color: #856404;
+}
+
+/* Cartões de Dicas */
+.card-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 3px solid #004085; /* Borda grossa para destaque */
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card h2 {
+  font-size: 26px;
+  color: #004085;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.card p {
+  margin-bottom: 15px;
+}
+
+/* Alertas destacados */
+.alerta {
+  background-color: #f8d7da;
+  color: #721c24;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  border: 2px solid #f5c6cb;
+}
+
+/* Botões grandes e acessíveis */
+.btn-duvida {
+  display: block;
+  width: 100%;
+  background-color: #28a745;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  padding: 20px;
+  text-decoration: none;
+  border-radius: 12px;
+  margin-top: 30px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-duvida:hover,
+.btn-duvida:focus {
+  background-color: #218838;
+  outline: 4px solid #000000;
+}
+
+/* Rodapé */
+footer {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 18px;
+  color: #555555;
+}
